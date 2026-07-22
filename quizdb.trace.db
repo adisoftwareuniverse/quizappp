@@ -1,0 +1,729 @@
+2026-03-15 16:35:21.467920+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "([*]'java','Thread class is in package:','java.lang','java.util','java.io','java.net','java.lang'),\000d\000a('java','Method to start thread:','run()','execute()','start()','init()','start()'),\000d\000a('java','Garbage collection removes:','Variables','Unused objects','Classes','Methods','Unused objects'),\000d\000a('java','Java supports multithreading for:','Security','Performance','Compilation','Storage','Performance'),\000d\000a('java','Bytecode is executed by:','Compiler','JVM','OS','JDK','JVM')"; expected "(, SELECT, TABLE, VALUES"; SQL statement:
+('java','Thread class is in package:','java.lang','java.util','java.io','java.net','java.lang'),
+('java','Method to start thread:','run()','execute()','start()','init()','start()'),
+('java','Garbage collection removes:','Variables','Unused objects','Classes','Methods','Unused objects'),
+('java','Java supports multithreading for:','Security','Performance','Compilation','Storage','Performance'),
+('java','Bytecode is executed by:','Compiler','JVM','OS','JDK','JVM') [42001-224]
+2026-03-15 16:36:01.352293+05:30 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "([*]'java','Thread class is in package:','java.lang','java.util','java.io','java.net','java.lang'),\000d\000a('java','Method to start thread:','run()','execute()','start()','init()','start()'),\000d\000a('java','Garbage collection removes:','Variables','Unused objects','Classes','Methods','Unused objects'),\000d\000a('java','Java supports multithreading for:','Security','Performance','Compilation','Storage','Performance'),\000d\000a('java','Bytecode is executed by:','Compiler','JVM','OS','JDK','JVM')"; expected "(, SELECT, TABLE, VALUES"; SQL statement:
+('java','Thread class is in package:','java.lang','java.util','java.io','java.net','java.lang'),
+('java','Method to start thread:','run()','execute()','start()','init()','start()'),
+('java','Garbage collection removes:','Variables','Unused objects','Classes','Methods','Unused objects'),
+('java','Java supports multithreading for:','Security','Performance','Compilation','Storage','Performance'),
+('java','Bytecode is executed by:','Compiler','JVM','OS','JDK','JVM') [42001-224]
+2026-03-18 21:58:33.800155+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Column "ANSWER" not found; SQL statement:
+INSERT INTO QUESTION (field, question, option1, option2, option3, option4, answer) VALUES
+
+('python','What is Python?','Low-level language','High-level language','Assembly language','Machine language','High-level language'),
+('python','Who developed Python?','Dennis Ritchie','James Gosling','Guido van Rossum','Bjarne Stroustrup','Guido van Rossum'),
+('python','Python files have extension:','.java','.py','.html','.exe','.py'),
+('python','Is Python case-sensitive?','No','Yes','Sometimes','Only for variables','Yes'),
+('python','Output function in Python is:','echo()','printf()','print()','display()','print()'),
+
+('python','Which is NOT a data type?','int','float','char','str','char'),
+('python','Which is integer?','"10"','10','10.5','True','10'),
+('python','String example:','100','True','"Hello"','3.14','"Hello"'),
+('python','type() is used to:','Print value','Check data type','Input value','Convert value','Check data type'),
+('python','Boolean values are:','0 and 1','Yes and No','True and False','On and Off','True and False'),
+
+('python','5 + 3 = ?','8','15','2','53','8'),
+('python','10 // 3 = ?','3','3.3','4','1','3'),
+('python','2 ** 3 = ?','6','8','9','5','8'),
+('python','== means:','Assignment','Equal comparison','Not equal','Greater than','Equal comparison'),
+('python','!= means:','Equal','Not equal','Greater','Assign','Not equal'),
+
+('python','Keyword for condition:','loop','if','def','case','if'),
+('python','elif means:','End if','Else if','Loop','Error','Else if'),
+('python','else is used for:','First condition','Loop','Default block','Function','Default block'),
+('python','Correct syntax:','if(condition)','if condition:','if condition then','if: condition','if condition:'),
+('python','Indentation means:','Comment','Spacing in code','Loop','Function','Spacing in code'),
+
+('python','Loop for fixed iterations:','while','do while','for','if','for'),
+('python','Loop until condition false:','for','if','while','switch','while'),
+('python','break does:','Skip','Stop loop','Continue','Restart','Stop loop'),
+('python','continue does:','Stop','Skip iteration','End program','Restart','Skip iteration'),
+('python','range(5) gives:','1–5','0–4','0–5','1–4','0–4'),
+
+('python','Function keyword:','func','define','def','function','def'),
+('python','Function returns using:','send','return','print','give','return'),
+('python','Parameters are:','Outputs','Inputs to function','Errors','Loops','Inputs to function'),
+('python','Lambda is:','Loop','Variable','Anonymous function','Class','Anonymous function'),
+('python','Function call example:','call func','func()','def func','run func','func()'),
+
+('python','List is:','Unordered','Ordered collection','Fixed','Constant','Ordered collection'),
+('python','List example:','{1,2}','(1,2)','[1,2]','<1,2>','[1,2]'),
+('python','Add element:','add()','push()','append()','insert()','append()'),
+('python','Remove element:','delete()','remove()','popall()','erase()','remove()'),
+('python','Index starts from:','1','0','-1','2','0'),
+
+('python','Tuple is:','Mutable','Immutable','Dynamic','Loop','Immutable'),
+('python','Tuple example:','[1,2]','{1,2}','(1,2)','<1,2>','(1,2)'),
+('python','Set is:','Ordered','Duplicate','Unique collection','List','Unique collection'),
+('python','Set example:','{1,2,3}','[1,2,3]','(1,2,3)','"123"','{1,2,3}'),
+('python','Tuple can be changed?','Yes','No','Sometimes','Only numbers','No'),
+
+('python','Dictionary stores:','Values only','Keys only','Key-value pairs','Numbers','Key-value pairs'),
+('python','Example:','[1,2]','(1,2)','{"a":1}','{1,2}','{"a":1}'),
+('python','Access value:','dict(key)','dict[key]','dict.value','get dict','dict[key]'),
+('python','Add key:','add()','dict["k"]=v','insert()','push()','dict["k"]=v'),
+('python','Keys are:','Duplicate','Unique','Ordered','Random','Unique'),
+
+('python','Interpreter does:','Compile','Execute line by line','Store code','Debug','Execute line by line'),
+('python','pip is:','Editor','Compiler','Package manager','IDE','Package manager'),
+('python','Module is:','Function','File with code','Loop','Class','File with code'),
+('python','import is used to:','Delete module','Add module','Run loop','Print','Add module'),
+('python','Exception is:','Output','Error during execution','Loop','Variable','Error during execution') [42122-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:514)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.table.Table.getColumn(Table.java:759)
+	at org.h2.command.Parser.parseColumn(Parser.java:1190)
+	at org.h2.command.Parser.parseColumnList(Parser.java:1175)
+	at org.h2.command.Parser.parseInsert(Parser.java:1549)
+	at org.h2.command.Parser.parsePrepared(Parser.java:719)
+	at org.h2.command.Parser.parse(Parser.java:592)
+	at org.h2.command.Parser.parse(Parser.java:564)
+	at org.h2.command.Parser.prepareCommand(Parser.java:483)
+	at org.h2.engine.SessionLocal.prepareLocal(SessionLocal.java:639)
+	at org.h2.engine.SessionLocal.prepareCommand(SessionLocal.java:559)
+	at org.h2.jdbc.JdbcConnection.prepareCommand(JdbcConnection.java:1166)
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:245)
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231)
+	at org.h2.server.web.WebApp.getResult(WebApp.java:1345)
+	at org.h2.server.web.WebApp.query(WebApp.java:1143)
+	at org.h2.server.web.WebApp.query(WebApp.java:1119)
+	at org.h2.server.web.WebApp.process(WebApp.java:245)
+	at org.h2.server.web.WebApp.processRequest(WebApp.java:177)
+	at org.h2.server.web.JakartaWebServlet.doGet(JakartaWebServlet.java:129)
+	at org.h2.server.web.JakartaWebServlet.doPost(JakartaWebServlet.java:166)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:384)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-18 21:58:53.860681+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Column "ANSWER" not found; SQL statement:
+INSERT INTO QUESTION (field, question, option1, option2, option3, option4, answer) VALUES
+
+('python','What is Python?','Low-level language','High-level language','Assembly language','Machine language','High-level language'),
+('python','Who developed Python?','Dennis Ritchie','James Gosling','Guido van Rossum','Bjarne Stroustrup','Guido van Rossum'),
+('python','Python files have extension:','.java','.py','.html','.exe','.py'),
+('python','Is Python case-sensitive?','No','Yes','Sometimes','Only for variables','Yes'),
+('python','Output function in Python is:','echo()','printf()','print()','display()','print()'),
+
+('python','Which is NOT a data type?','int','float','char','str','char'),
+('python','Which is integer?','"10"','10','10.5','True','10'),
+('python','String example:','100','True','"Hello"','3.14','"Hello"'),
+('python','type() is used to:','Print value','Check data type','Input value','Convert value','Check data type'),
+('python','Boolean values are:','0 and 1','Yes and No','True and False','On and Off','True and False'),
+
+('python','5 + 3 = ?','8','15','2','53','8'),
+('python','10 // 3 = ?','3','3.3','4','1','3'),
+('python','2 ** 3 = ?','6','8','9','5','8'),
+('python','== means:','Assignment','Equal comparison','Not equal','Greater than','Equal comparison'),
+('python','!= means:','Equal','Not equal','Greater','Assign','Not equal'),
+
+('python','Keyword for condition:','loop','if','def','case','if'),
+('python','elif means:','End if','Else if','Loop','Error','Else if'),
+('python','else is used for:','First condition','Loop','Default block','Function','Default block'),
+('python','Correct syntax:','if(condition)','if condition:','if condition then','if: condition','if condition:'),
+('python','Indentation means:','Comment','Spacing in code','Loop','Function','Spacing in code'),
+
+('python','Loop for fixed iterations:','while','do while','for','if','for'),
+('python','Loop until condition false:','for','if','while','switch','while'),
+('python','break does:','Skip','Stop loop','Continue','Restart','Stop loop'),
+('python','continue does:','Stop','Skip iteration','End program','Restart','Skip iteration'),
+('python','range(5) gives:','1–5','0–4','0–5','1–4','0–4'),
+
+('python','Function keyword:','func','define','def','function','def'),
+('python','Function returns using:','send','return','print','give','return'),
+('python','Parameters are:','Outputs','Inputs to function','Errors','Loops','Inputs to function'),
+('python','Lambda is:','Loop','Variable','Anonymous function','Class','Anonymous function'),
+('python','Function call example:','call func','func()','def func','run func','func()'),
+
+('python','List is:','Unordered','Ordered collection','Fixed','Constant','Ordered collection'),
+('python','List example:','{1,2}','(1,2)','[1,2]','<1,2>','[1,2]'),
+('python','Add element:','add()','push()','append()','insert()','append()'),
+('python','Remove element:','delete()','remove()','popall()','erase()','remove()'),
+('python','Index starts from:','1','0','-1','2','0'),
+
+('python','Tuple is:','Mutable','Immutable','Dynamic','Loop','Immutable'),
+('python','Tuple example:','[1,2]','{1,2}','(1,2)','<1,2>','(1,2)'),
+('python','Set is:','Ordered','Duplicate','Unique collection','List','Unique collection'),
+('python','Set example:','{1,2,3}','[1,2,3]','(1,2,3)','"123"','{1,2,3}'),
+('python','Tuple can be changed?','Yes','No','Sometimes','Only numbers','No'),
+
+('python','Dictionary stores:','Values only','Keys only','Key-value pairs','Numbers','Key-value pairs'),
+('python','Example:','[1,2]','(1,2)','{"a":1}','{1,2}','{"a":1}'),
+('python','Access value:','dict(key)','dict[key]','dict.value','get dict','dict[key]'),
+('python','Add key:','add()','dict["k"]=v','insert()','push()','dict["k"]=v'),
+('python','Keys are:','Duplicate','Unique','Ordered','Random','Unique'),
+
+('python','Interpreter does:','Compile','Execute line by line','Store code','Debug','Execute line by line'),
+('python','pip is:','Editor','Compiler','Package manager','IDE','Package manager'),
+('python','Module is:','Function','File with code','Loop','Class','File with code'),
+('python','import is used to:','Delete module','Add module','Run loop','Print','Add module'),
+('python','Exception is:','Output','Error during execution','Loop','Variable','Error during execution') [42122-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:514)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.table.Table.getColumn(Table.java:759)
+	at org.h2.command.Parser.parseColumn(Parser.java:1190)
+	at org.h2.command.Parser.parseColumnList(Parser.java:1175)
+	at org.h2.command.Parser.parseInsert(Parser.java:1549)
+	at org.h2.command.Parser.parsePrepared(Parser.java:719)
+	at org.h2.command.Parser.parse(Parser.java:592)
+	at org.h2.command.Parser.parse(Parser.java:564)
+	at org.h2.command.Parser.prepareCommand(Parser.java:483)
+	at org.h2.engine.SessionLocal.prepareLocal(SessionLocal.java:639)
+	at org.h2.engine.SessionLocal.prepareCommand(SessionLocal.java:559)
+	at org.h2.jdbc.JdbcConnection.prepareCommand(JdbcConnection.java:1166)
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:245)
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231)
+	at org.h2.server.web.WebApp.getResult(WebApp.java:1345)
+	at org.h2.server.web.WebApp.query(WebApp.java:1143)
+	at org.h2.server.web.WebApp.query(WebApp.java:1119)
+	at org.h2.server.web.WebApp.process(WebApp.java:245)
+	at org.h2.server.web.WebApp.processRequest(WebApp.java:177)
+	at org.h2.server.web.JakartaWebServlet.doGet(JakartaWebServlet.java:129)
+	at org.h2.server.web.JakartaWebServlet.doPost(JakartaWebServlet.java:166)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:384)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-19 10:07:30.448146+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "QUESTIONS" not found; SQL statement:
+select *from questions [42102-224]
+2026-03-19 10:15:14.235220+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "([*]151, 'Execute line by line', 'python', 'Compile', 'Execute line by line', 'Store code', 'Debug', 'Interpreter does:'),\000d\000a(152, 'Package manager', 'python', 'Editor', 'Compiler', 'Package manager', 'IDE', 'pip is:'),\000d\000a(153, 'File with code', 'python', 'Function', 'File with code', 'Loop', 'Class', 'Module is:'),\000d\000a(154, 'Add module', 'python', 'Delete module', 'Add module', 'Run loop', 'Print', 'import is used to:'),\000d\000a(155, 'Error during execution', 'python', 'Output', 'Error during execution', 'Loop', 'Variable', 'Exception is:')"; expected "(, SELECT, TABLE, VALUES"; SQL statement:
+(151, 'Execute line by line', 'python', 'Compile', 'Execute line by line', 'Store code', 'Debug', 'Interpreter does:'),
+(152, 'Package manager', 'python', 'Editor', 'Compiler', 'Package manager', 'IDE', 'pip is:'),
+(153, 'File with code', 'python', 'Function', 'File with code', 'Loop', 'Class', 'Module is:'),
+(154, 'Add module', 'python', 'Delete module', 'Add module', 'Run loop', 'Print', 'import is used to:'),
+(155, 'Error during execution', 'python', 'Output', 'Error during execution', 'Loop', 'Variable', 'Exception is:') [42001-224]
+2026-03-19 20:36:49.010788+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "delete [*]*from quiz_result"; expected "identifier"; SQL statement:
+delete *from quiz_result [42001-224]
+2026-03-19 20:37:44.279811+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "delete [*]*from quiz result"; expected "identifier"; SQL statement:
+delete *from quiz result [42001-224]
+2026-03-19 21:23:06.378435+05:30 jdbc[24]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "delete[*]*from quiz_result"; expected "identifier"; SQL statement:
+delete*from quiz_result [42001-224]
+2026-03-19 23:26:16.065161+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "delete [*]*from quiz_result"; expected "identifier"; SQL statement:
+delete *from quiz_result [42001-224]
+2026-03-20 10:56:49.062178+05:30 database: flush
+org.h2.message.DbException: General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-4.31.0.RELEASE/quizappp/quizdb.mv.db [2.2.224/7]" [50000-224]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1546)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:371)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:291)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:343)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:125)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.getConnectionUrl(H2ConsoleAutoConfiguration.java:94)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.stream.SortedOps$RefSortingSink.end(SortedOps.java:395)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:261)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:261)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:575)
+	at java.base/java.util.stream.AbstractPipeline.evaluateToArrayNode(AbstractPipeline.java:260)
+	at java.base/java.util.stream.ReferencePipeline.toArray(ReferencePipeline.java:616)
+	at java.base/java.util.stream.ReferencePipeline.toArray(ReferencePipeline.java:622)
+	at java.base/java.util.stream.ReferencePipeline.toList(ReferencePipeline.java:627)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.logDataSources(H2ConsoleAutoConfiguration.java:86)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.lambda$h2Console$0(H2ConsoleAutoConfiguration.java:69)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.withThreadContextClassLoader(H2ConsoleAutoConfiguration.java:78)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.h2Console(H2ConsoleAutoConfiguration.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:146)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:644)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:636)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.getOrderedBeansOfType(ServletContextInitializerBeans.java:211)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.getOrderedBeansOfType(ServletContextInitializerBeans.java:202)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addServletContextInitializerBeans(ServletContextInitializerBeans.java:97)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.<init>(ServletContextInitializerBeans.java:86)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.getServletContextInitializerBeans(ServletWebServerApplicationContext.java:266)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.selfInitialize(ServletWebServerApplicationContext.java:240)
+	at org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:52)
+	at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4412)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+	at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:772)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+	at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:203)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:870)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+	at org.apache.catalina.startup.Tomcat.start(Tomcat.java:437)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:128)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.<init>(TomcatWebServer.java:107)
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getTomcatWebServer(TomcatServletWebServerFactory.java:516)
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:222)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:188)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:162)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:619)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.quiz.quizapp.QuizapppApplication.main(QuizapppApplication.java:10)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-4.31.0.RELEASE/quizappp/quizdb.mv.db [2.2.224/7]" [50000-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 99 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-4.31.0.RELEASE/quizappp/quizdb.mv.db [2.2.224/7]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
+	... 93 more
+2026-03-20 10:56:50.893873+05:30 database: flush
+org.h2.message.DbException: General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-4.31.0.RELEASE/quizappp/quizdb.mv.db [2.2.224/7]" [50000-224]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1546)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:371)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:291)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:343)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:125)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:292)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:124)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:78)
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215)
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:221)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:189)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1431)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1502)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1853)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1802)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:954)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.quiz.quizapp.QuizapppApplication.main(QuizapppApplication.java:10)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-4.31.0.RELEASE/quizappp/quizdb.mv.db [2.2.224/7]" [50000-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 63 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-4.31.0.RELEASE/quizappp/quizdb.mv.db [2.2.224/7]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
+	... 57 more
+2026-03-20 10:56:52.825478+05:30 database: flush
+org.h2.message.DbException: General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-4.31.0.RELEASE/quizappp/quizdb.mv.db [2.2.224/7]" [50000-224]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1546)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:371)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:291)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:343)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:125)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl.getIsolatedConnection(DdlTransactionIsolatorNonJtaImpl.java:46)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl.getIsolatedConnection(DdlTransactionIsolatorNonJtaImpl.java:39)
+	at org.hibernate.tool.schema.internal.exec.ImprovedExtractionContextImpl.getJdbcConnection(ImprovedExtractionContextImpl.java:63)
+	at org.hibernate.tool.schema.extract.spi.ExtractionContext.getQueryResults(ExtractionContext.java:43)
+	at org.hibernate.tool.schema.extract.internal.SequenceInformationExtractorLegacyImpl.extractMetadata(SequenceInformationExtractorLegacyImpl.java:39)
+	at org.hibernate.tool.schema.extract.internal.DatabaseInformationImpl.initializeSequences(DatabaseInformationImpl.java:66)
+	at org.hibernate.tool.schema.extract.internal.DatabaseInformationImpl.<init>(DatabaseInformationImpl.java:60)
+	at org.hibernate.tool.schema.internal.Helper.buildDatabaseInformation(Helper.java:185)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:100)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:322)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:457)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1506)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1853)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1802)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:954)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.quiz.quizapp.QuizapppApplication.main(QuizapppApplication.java:10)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-4.31.0.RELEASE/quizappp/quizdb.mv.db [2.2.224/7]" [50000-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 67 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-4.31.0.RELEASE/quizappp/quizdb.mv.db [2.2.224/7]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
+	... 61 more
+2026-03-24 20:28:24.255808+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "QUESTIONS" not found; SQL statement:
+INSERT INTO questions (question, option_a, option_b, option_c, option_d, correct_answer, round) VALUES
+
+-- ROUND 1
+('What does HTML stand for?', 'Hyper Trainer Marking Language', 'Hyper Text Markup Language', 'Hyper Text Marketing Language', 'Hyper Tool Multi Language', 'B', 1),
+('Who is the father of HTML?', 'Bill Gates', 'Tim Berners-Lee', 'Steve Jobs', 'Elon Musk', 'B', 1),
+('HTML files are saved with which extension?', '.ht', '.html', '.hml', '.xml', 'B', 1),
+('Which tag is used to create a hyperlink?', '<link>', '<a>', '<href>', '<url>', 'B', 1),
+('Which tag is used for inserting an image?', '<image>', '<img>', '<pic>', '<src>', 'B', 1),
+
+-- ROUND 2
+('<!DOCTYPE html> is used for?', 'Styling', 'Declaring HTML version', 'Creating links', 'Adding scripts', 'B', 2),
+('Which tag contains metadata?', '<meta>', '<head>', '<body>', '<title>', 'B', 2),
+('Which tag displays page title?', '<meta>', '<head>', '<title>', '<h1>', 'C', 2),
+('Where is visible content placed?', '<head>', '<meta>', '<body>', '<html>', 'C', 2),
+('Root element of HTML?', '<root>', '<body>', '<html>', '<main>', 'C', 2),
+
+-- ROUND 3
+('Bold text tag?', '<bold>', '<b>', '<strong>', 'Both B & C', 'D', 3),
+('Italic text tag?', '<i>', '<italic>', '<it>', '<emphasis>', 'A', 3),
+('Line break tag?', '<break>', '<br>', '<lb>', '<line>', 'B', 3),
+('Paragraph tag?', '<p>', '<para>', '<text>', '<pg>', 'A', 3),
+('Largest heading tag?', '<h6>', '<h1>', '<h3>', '<head>', 'B', 3),
+
+-- ROUND 4
+('Ordered list tag?', '<ul>', '<ol>', '<li>', '<list>', 'B', 4),
+('Unordered list tag?', '<ol>', '<ul>', '<li>', '<list>', 'B', 4),
+('List item tag?', '<li>', '<item>', '<list>', '<ul>', 'A', 4),
+('Default bullet type?', 'Square', 'Disc', 'Circle', 'None', 'B', 4),
+('Which list uses numbers?', '<ul>', '<ol>', '<li>', '<dl>', 'B', 4),
+
+-- ROUND 5
+('Attribute for link URL?', 'src', 'href', 'link', 'url', 'B', 5),
+('Open link in new tab?', 'target=_self', 'target=_blank', 'target=_new', 'target=_top', 'B', 5),
+('Image path attribute?', 'href', 'src', 'link', 'path', 'B', 5),
+('Alt attribute used for?', 'Styling', 'Alternate text', 'Linking', 'Script', 'B', 5),
+('Video tag?', '<media>', '<video>', '<movie>', '<vid>', 'B', 5),
+
+-- ROUND 6
+('Table tag?', '<tab>', '<table>', '<tr>', '<td>', 'B', 6),
+('Table row?', '<td>', '<tr>', '<th>', '<row>', 'B', 6),
+('Table data cell?', '<td>', '<tr>', '<th>', '<cell>', 'A', 6),
+('Table header?', '<thead>', '<th>', '<header>', '<hd>', 'B', 6),
+('Border attribute used in?', '<table>', '<tr>', '<td>', 'All', 'A', 6),
+
+-- ROUND 7
+('Form tag?', '<input>', '<form>', '<field>', '<data>', 'B', 7),
+('Input field tag?', '<text>', '<input>', '<field>', '<enter>', 'B', 7),
+('Password input type?', 'text', 'password', 'pass', 'hidden', 'B', 7),
+('Submit button type?', 'submit', 'send', 'button', 'click', 'A', 7),
+('Label tag?', '<lab>', '<label>', '<lbl>', '<text>', 'B', 7),
+
+-- ROUND 8
+('Semantic tag example?', '<div>', '<span>', '<header>', '<b>', 'C', 8),
+('Navigation tag?', '<nav>', '<menu>', '<link>', '<section>', 'A', 8),
+('Footer tag?', '<bottom>', '<footer>', '<end>', '<last>', 'B', 8),
+('Article tag?', '<article>', '<content>', '<section>', '<main>', 'A', 8),
+('Main content tag?', '<main>', '<body>', '<section>', '<div>', 'A', 8),
+
+-- ROUND 9
+('ID attribute is?', 'Unique', 'Repeated', 'Optional', 'Global', 'A', 9),
+('Class attribute is?', 'Unique', 'Multiple allowed', 'Single only', 'Not used', 'B', 9),
+('Style attribute used for?', 'Structure', 'Styling', 'Linking', 'Script', 'B', 9),
+('Title attribute shows?', 'Tooltip', 'Image', 'Link', 'Color', 'A', 9),
+('Disabled attribute does?', 'Enables field', 'Disables input', 'Deletes input', 'Hides input', 'B', 9),
+
+-- ROUND 10
+('HTML5 introduced?', 'Video/audio', 'Tables', 'Links', 'Lists', 'A', 10),
+('Canvas used for?', 'Styling', 'Graphics', 'Forms', 'Links', 'B', 10),
+('Local storage is?', 'Temporary', 'Permanent in browser', 'Server storage', 'Cache', 'B', 10),
+('<iframe> used for?', 'Image', 'Embedding page', 'Script', 'Audio', 'B', 10),
+('Meta viewport is used for?', 'SEO', 'Responsive design', 'Styling', 'Script', 'B', 10) [42102-224]
+2026-03-24 20:31:17.121660+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "QUIZ_QUESTION" not found; SQL statement:
+INSERT INTO quiz_question VALUES
+(106,'html','What does HTML stand for?','Hyper Trainer Marking Language','Hyper Text Markup Language','Hyper Text Marketing Language','Hyper Tool Multi Language','Hyper Text Markup Language'),
+
+(107,'html','Who is the father of HTML?','Bill Gates','Tim Berners-Lee','Steve Jobs','Elon Musk','Tim Berners-Lee'),
+
+(108,'html','HTML files are saved with which extension?','.ht','.html','.hml','.xml','.html'),
+
+(109,'html','Which tag is used to create a hyperlink?','<link>','<a>','<href>','<url>','<a>'),
+
+(110,'html','Which tag is used for inserting an image?','<image>','<img>','<pic>','<src>','<img>'),
+
+(111,'html','Which tag defines the document type?','<doctype>','<html>','<!DOCTYPE html>','<doc>','<!DOCTYPE html>'),
+
+(112,'html','Which tag contains metadata?','<meta>','<head>','<body>','<title>','<head>'),
+
+(113,'html','Which tag displays page title in browser tab?','<meta>','<head>','<title>','<h1>','<title>'),
+
+(114,'html','Where is visible content placed?','<head>','<meta>','<body>','<html>','<body>'),
+
+(115,'html','Root element of HTML?','<root>','<body>','<html>','<main>','<html>'),
+
+(116,'html','Bold text tag?','<bold>','<b>','<strong>','Both B & C','Both B & C'),
+
+(117,'html','Italic text tag?','<i>','<italic>','<it>','<emphasis>','<i>'),
+
+(118,'html','Line break tag?','<break>','<br>','<lb>','<line>','<br>'),
+
+(119,'html','Paragraph tag?','<p>','<para>','<text>','<pg>','<p>'),
+
+(120,'html','Heading largest size?','<h6>','<h1>','<h3>','<head>','<h1>'),
+
+(121,'html','Ordered list tag?','<ul>','<ol>','<li>','<list>','<ol>'),
+
+(122,'html','Unordered list tag?','<ol>','<ul>','<li>','<list>','<ul>'),
+
+(123,'html','List item tag?','<li>','<item>','<list>','<ul>','<li>'),
+
+(124,'html','Default bullet type?','Square','Disc','Circle','None','Disc'),
+
+(125,'html','Which list uses numbers?','<ul>','<ol>','<li>','<dl>','<ol>'),
+
+(126,'html','Attribute for link URL?','src','href','link','url','href'),
+
+(127,'html','Open link in new tab?','target=_self','target=_blank','target=_new','target=_top','target=_blank'),
+
+(128,'html','Image path attribute?','href','src','link','path','src'),
+
+(129,'html','Alt attribute used for?','Styling','Alternate text','Linking','Script','Alternate text'),
+
+(130,'html','Video tag?','<media>','<video>','<movie>','<vid>','<video>'),
+
+(131,'html','Table tag?','<tab>','<table>','<tr>','<td>','<table>'),
+
+(132,'html','Table row?','<td>','<tr>','<th>','<row>','<tr>'),
+
+(133,'html','Table data cell?','<td>','<tr>','<th>','<cell>','<td>'),
+
+(134,'html','Table header?','<thead>','<th>','<header>','<hd>','<th>'),
+
+(135,'html','Border attribute used in?','<table>','<tr>','<td>','All','<table>'),
+
+(136,'html','Form tag?','<input>','<form>','<field>','<data>','<form>'),
+
+(137,'html','Input field tag?','<text>','<input>','<field>','<enter>','<input>'),
+
+(138,'html','Password input type?','text','password','pass','hidden','password'),
+
+(139,'html','Submit button type?','submit','send','button','click','submit'),
+
+(140,'html','Label tag?','<lab>','<label>','<lbl>','<text>','<label>'),
+
+(141,'html','Semantic tag example?','<div>','<span>','<header>','<b>','<header>'),
+
+(142,'html','Navigation section tag?','<nav>','<menu>','<link>','<section>','<nav>'),
+
+(143,'html','Footer tag?','<bottom>','<footer>','<end>','<last>','<footer>'),
+
+(144,'html','Article content tag?','<article>','<content>','<section>','<main>','<article>'),
+
+(145,'html','Main content tag?','<main>','<body>','<section>','<div>','<main>'),
+
+(146,'html','ID attribute is?','Unique','Repeated','Optional','Global','Unique'),
+
+(147,'html','Class attribute is?','Unique','Multiple allowed','Single only','Not used','Multiple allowed'),
+
+(148,'html','Style attribute used for?','Structure','Styling','Linking','Script','Styling'),
+
+(149,'html','Title attribute shows?','Tooltip','Image','Link','Color','Tooltip'),
+
+(150,'html','Disabled attribute does?','Enables field','Disables input','Deletes input','Hides input','Disables input'),
+
+(151,'html','HTML5 introduced?','Video/audio','Tables','Links','Lists','Video/audio'),
+
+(152,'html','Canvas used for?','Styling','Graphics','Forms','Links','Graphics'),
+
+(153,'html','Local storage is?','Temporary','Permanent in browser','Server storage','Cache','Permanent in browser'),
+
+(154,'html','iframe used for?','Image','Embedding page','Script','Audio','Embedding page'),
+
+(155,'html','Meta viewport is used for?','SEO','Responsive design','Styling','Script','Responsive design') [42102-224]
+2026-03-25 21:47:04.861808+05:30 jdbc[17]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "QUESTIONS" not found; SQL statement:
+select *from questions [42102-224]
+2026-04-23 00:03:40.818246+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "QUESTIONS" not found; SQL statement:
+select*from questions [42102-224]
